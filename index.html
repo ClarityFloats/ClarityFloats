@@ -78,8 +78,8 @@
              data-last-day="2026-11-30T00:00:00-06:00"
              data-ends="2026-12-01T00:00:00-06:00">
             <a class="promo-link" href="/black-friday/">
-                <strong>Black Friday: Buy 3, Get 3</strong>
-                <span class="promo-text">Our best deal of the year. <span class="promo-when">Ends Nov 30.</span></span>
+                <strong>FINAL DAY: Buy 3, Get 3</strong>
+                <span class="promo-text">Our best deal of the year. <span class="promo-when">Ends tonight at midnight.</span></span>
                 <span class="promo-cta">Shop the deal &rarr;</span>
             </a>
             <button type="button" class="promo-close" aria-label="Hide this banner">&times;</button>
@@ -709,12 +709,12 @@
                 <div class="deal-pop-bubble"><b>$272</b><span>$544 value</span></div>
             </div>
             <div class="deal-pop-body">
-                <span class="deal-pop-tag">Black Friday at Clarity</span>
+                <span class="deal-pop-tag">FINAL DAY &middot; Black Friday at Clarity</span>
                 <h2 id="dealPopTitle">Buy 3, <em>get 3.</em></h2>
                 <p id="dealPopDesc" class="deal-pop-lede">Float + infrared sauna + massage. Buy one of each, get one of each <strong>free</strong>. Our best deal of the year.</p>
                 <p class="deal-pop-also"><strong>Also:</strong> buy a massage, get a FREE float <span class="text-nowrap">for $134</span></p>
                 <a class="btn btn-primary btn-lg deal-pop-cta" href="/black-friday/">See the Black Friday deals &rarr;</a>
-                <p class="deal-pop-when"><span class="deal-pop-ends">Ends Nov 30. Makes a great gift.</span></p>
+                <p class="deal-pop-when"><span class="deal-pop-ends">FINAL DAY! Ends tonight at midnight.</span></p>
                 <button type="button" class="deal-pop-no" data-pop-close>No thanks</button>
             </div>
         </div>
@@ -807,7 +807,7 @@
             var dismissed = false;
             try { dismissed = sessionStorage.getItem('promoBarClosed') === bar.getAttribute('data-ends'); } catch (e) {}
             if (dismissed || now < starts || now >= ends) return;
-            if (now >= lastDay) bar.querySelector('.promo-when').textContent = 'Last day! Ends tonight at midnight.';
+            if (now >= lastDay) bar.querySelector('.promo-when').textContent = 'Ends tonight at midnight.';
             bar.hidden = false;
             document.body.classList.add('has-promo');
             bar.querySelector('.promo-link').addEventListener('click', function () {
@@ -858,7 +858,7 @@
                 if (isLastDay && seen.lastDayShown) return;
             }
 
-            if (isLastDay) pop.querySelector('.deal-pop-ends').textContent = 'Last day! Ends tonight at midnight.';
+            if (isLastDay) pop.querySelector('.deal-pop-ends').textContent = 'FINAL DAY! Ends tonight at midnight.';
 
             var lastFocus = null;
             function open() {
