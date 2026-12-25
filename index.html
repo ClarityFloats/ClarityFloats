@@ -75,6 +75,7 @@
         <!-- Holiday deals banner: shows Dec 7 - Dec 31, 2026 (dates on data-* attributes; hidden automatically after data-ends) -->
         <div class="promo-bar" id="promoBar" hidden
              data-starts="2026-12-07T00:00:00-06:00"
+             data-tp-starts="2026-12-26T00:00:00-06:00"
              data-last-day="2026-12-31T00:00:00-06:00"
              data-ends="2027-01-01T00:00:00-06:00">
             <a class="promo-link" href="/holiday/">
@@ -697,6 +698,7 @@
     <!-- Holiday deals pop-up: shows Dec 7 - Dec 31, 2026 on the home page (dates on data-* attributes). Preview any time with ?bf-popup -->
     <div class="deal-pop" id="dealPop" hidden
          data-starts="2026-12-07T00:00:00-06:00"
+         data-tp-starts="2026-12-26T00:00:00-06:00"
          data-last-day="2026-12-31T00:00:00-06:00"
          data-ends="2027-01-01T00:00:00-06:00"
          data-delay-ms="5000"
@@ -807,6 +809,12 @@
             var dismissed = false;
             try { dismissed = sessionStorage.getItem('promoBarClosed') === bar.getAttribute('data-ends'); } catch (e) {}
             if (dismissed || now < starts || now >= ends) return;
+            var tpStarts = new Date(bar.getAttribute('data-tp-starts'));
+            if (!isNaN(tpStarts) && now >= tpStarts) {
+                // Dec 26-31: the Triple Pack is back alongside the 2-for-1 deals
+                bar.querySelector('strong').textContent = 'The Triple Pack is back + 2 for 1 deals';
+                bar.querySelector('.promo-text').innerHTML = '6 sessions for $272, plus floats and infrared sauna 2 for 1. <span class="promo-when">Through Dec 31.</span>';
+            }
             if (now >= lastDay) bar.querySelector('.promo-when').textContent = 'Last day! Ends tonight at midnight.';
             bar.hidden = false;
             document.body.classList.add('has-promo');
@@ -832,6 +840,14 @@
             var key = 'holidayPopup2026';
             var preview = /[?&]bf-popup\b/.test(location.search);
             var now = new Date();
+            var tpStarts = new Date(pop.getAttribute('data-tp-starts'));
+            var tpOn = (!isNaN(tpStarts) && now >= tpStarts) || /[?&]bf-popup=tp\b/.test(location.search);
+            if (tpOn) {
+                // Dec 26-31: new key so visitors who closed the December pop-up see the Triple Pack news once
+                key = 'holidayPopup2026tp';
+                pop.querySelector('.deal-pop-tag').textContent = 'The Triple Pack is back';
+                pop.querySelector('.deal-pop-lede').textContent = 'Float or infrared sauna, two for the price of one. Plus the Triple Pack: 2 floats, 2 saunas and 2 massages for $272.';
+            }
             var starts = new Date(pop.getAttribute('data-starts'));
             var lastDay = new Date(pop.getAttribute('data-last-day'));
             var ends = new Date(pop.getAttribute('data-ends'));
