@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Holiday Deals at Clarity Float Spa | Buy One, Get One Free</title>
-  <meta name="description" content="Holiday deals at Clarity Float Spa in Columbia, MO: buy one float or infrared sauna, get one free, or buy a massage and get a FREE float. Through December 31.">
+  <title>New Year Deals at Clarity Float Spa | Buy One, Get One Free</title>
+  <meta name="description" content="You made it through the holidays. Start 2027 rested at Clarity Float Spa in Columbia, MO: buy one float or infrared sauna, get one free, the Triple Pack is back, or buy a massage and get a FREE float. Through December 31.">
 
   <meta property="og:title" content="Holiday Deals at Clarity Float Spa: Buy One, Get One Free">
-  <meta property="og:description" content="Two floats for $89, two saunas for $49, or a massage with a free float. Gift cards arrive by email in minutes.">
+  <meta property="og:description" content="Two floats for $89, two saunas for $49, the Triple Pack for $272, or a massage with a free float. Through December 31.">
   <meta property="og:image" content="https://clarityfloats.com/img/black-friday/hero-pod.jpg">
   <meta property="og:url" content="https://clarityfloats.com/holiday">
 
@@ -476,6 +476,9 @@
     .price-bubble b { font-size: 30px; }
     .price-bubble span { font-size: 11px; }
     @media (max-width: 640px) { .price-bubble b { font-size: 18px; } .price-bubble span { font-size: 9px; } }
+    .tp-show { display: none !important; }
+    .tp-on .tp-show { display: revert !important; }
+    .tp-on .tp-hide { display: none !important; }
     .gift-note { display: flex; gap: 14px; align-items: flex-start; margin-top: 28px; padding: 18px 22px; border-radius: 1rem;
                  background: #fff; box-shadow: var(--card-shadow); }
     .gift-note svg { width: 28px; height: 28px; flex: none; color: #16a085; margin-top: 2px; }
@@ -520,6 +523,7 @@
        data-ends        : the moment the offers end; buy buttons hide after this -->
   <div id="bf"
        data-sale-starts="2026-12-01T00:00:00-06:00"
+       data-tp-starts="2026-12-26T00:00:00-06:00"
        data-last-day="2026-12-31T00:00:00-06:00"
        data-ends="2027-01-01T00:00:00-06:00">
 
@@ -532,6 +536,7 @@
       <ul class="cf-menu" id="cfMenu">
         <li><a href="/">Home</a></li>
         <li><a href="#deals">The deals</a></li>
+        <li class="tp-show"><a href="#triple-pack">Triple Pack</a></li>
         <li><a href="#massage-float">Massage + Float</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a class="cf-book" href="https://clarityfloats.floathelm.com/booking" target="_blank" rel="noopener">Book</a></li>
@@ -543,19 +548,20 @@
     <div class="hero-band"><div class="wrap">
       <div class="hero">
         <div>
-          <span class="tag tag-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg> Holiday deals at Clarity</span>
-          <h1>Buy one,<br><em>get one free.</em></h1>
-          <p class="lede">Float and infrared sauna. Two for the price of one, for a limited time. Keep one, gift one.</p>
+          <span class="tag tag-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg> You made it through the holidays</span>
+          <h1>Start the new year<br><em>rested.</em></h1>
+          <p class="lede">Buy one float or infrared sauna, get one free, through December 31. Keep one for your fresh start. Give one to someone who carried a lot this year.</p>
           <div class="hero-ctas cta-live">
             <a class="btn btn-primary" href="#deals">See the deals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a class="btn btn-secondary" href="https://clarityfloats.floathelm.com/store/giftcards/1247977" target="_blank" rel="noopener" onclick="dealClick('Massage + Float', 134)">Massage + FREE Float for $134</a>
+            <a class="btn btn-secondary tp-show" href="#triple-pack">The Triple Pack is back</a>
+            <a class="btn btn-secondary tp-hide" href="https://clarityfloats.floathelm.com/store/giftcards/1247977" target="_blank" rel="noopener" onclick="dealClick('Massage + Float', 134)">Massage + FREE Float for $134</a>
           </div>
           <p class="ended-note">The holiday deals are over. Thanks for floating with us!</p>
           <p class="ends"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> <span id="when-line">On now through December 31</span></p>
         </div>
         <div class="hero-photo">
           <img src="/img/black-friday/hero-pod.jpg" alt="A guest relaxing in a glowing teal float pod at Clarity Float Spa">
-          <div class="price-bubble"><b>2&nbsp;for&nbsp;1</b><span>all December</span></div>
+          <div class="price-bubble"><b>2&nbsp;for&nbsp;1</b><span>through Dec 31</span></div>
         </div>
       </div>
     </div></div>
@@ -565,7 +571,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Pick one. The second is on us.</h2>
-          <p>Every deal comes as a gift card with two sessions. Keep both, or share one with someone you love.</p>
+          <p>Every deal comes as a gift card with two sessions. Use both to reset after a full season, or pass one to the friend who hosted, the parent who drove, or the coworker who covered for you.</p>
         </div>
         <div class="deal-grid">
           <article class="deal deal-card" id="float60" data-bb-name="60-minute float · $89" data-bb-sub="2 for 1 · $178 value" data-href="https://clarityfloats.floathelm.com/store/giftcards/1214549" data-value="89" data-label="BOGO 60 Float">
@@ -661,8 +667,65 @@
         </div>
         <div class="gift-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-          <p><strong>Last-minute gift? You're covered.</strong> Gift cards arrive by email within minutes, ready to print or forward, right up to Christmas morning.</p>
+          <p><strong>A thank-you that arrives in minutes.</strong> Gift cards land by email, ready to print or forward. Credits never expire, so they can save it for the week they need it most.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- ── Triple Pack (back Dec 26–31; hidden before data-tp-starts) ── -->
+    <section class="tp-show" id="triple-pack-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>The Triple Pack is back. Six days only.</h2>
+          <p>Our best deal of the year returns December 26–31. Six sessions to carry you into January, or to split with someone who earned a break.</p>
+        </div>
+          <article class="deal deal-main deal-wide" id="triple-pack" data-bb-name="Triple Pack · $272" data-bb-sub="6 sessions · $544 value" data-href="https://clarityfloats.floathelm.com/store/giftcards/1221357" data-value="272" data-label="Triple Pack">
+            <div class="deal-info">
+            <span class="tag tag-sage">Back Dec 26–31 · Best value</span>
+            <h3>The Triple Pack: Buy 3, Get 3</h3>
+            <p class="sub">Buy 1 Float + 1 Sauna + 1 Massage. Get 1 Float + 1 Sauna + 1 Massage <strong>FREE</strong>.</p>
+            <p class="love">💆 The only way to get a massage at half price this season.</p>
+
+            <div class="price-row">
+              <span class="price">$272</span>
+              <span class="was"><s>$544</s> value</span>
+            </div>
+            <p class="save"><span class="tag tag-accent">You save $272 · 50% off</span></p>
+            </div>
+
+            <ul class="items">
+              <li>
+                <span class="ico ico-float"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>
+                <span class="name">2 × 60-minute float <small>Pay for 1, the 2nd is free</small></span>
+                <span class="val"><s>$178</s> $89</span>
+              </li>
+              <li>
+                <span class="ico ico-sauna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span>
+                <span class="name">2 × 40-minute infrared sauna <small>Pay for 1, the 2nd is free</small></span>
+                <span class="val"><s>$98</s> $49</span>
+              </li>
+              <li>
+                <span class="ico ico-massage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+                <span class="name">2 × 60-minute massage <small>Pay for 1, the 2nd is free</small></span>
+                <span class="val"><s>$268</s> $134</span>
+              </li>
+              <li class="total">
+                <span class="name">6 sessions · you pay</span>
+                <span class="val"><s>$544</s> $272</span>
+              </li>
+            </ul>
+
+            <div class="deal-buy">
+            <div class="cta-live">
+              <a class="btn btn-primary btn-block" href="https://clarityfloats.floathelm.com/store/giftcards/1221357" target="_blank" rel="noopener" onclick="dealClick('Triple Pack', 272)">
+                Get the Triple Pack for $272
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+            <p class="ended-note">This offer has ended.</p>
+            <p class="fine">Values based on Clarity's regular non-member prices.</p>
+          </div>
+          </article>
       </div>
     </section>
 
@@ -731,8 +794,8 @@
 
         <div class="closer">
           <div>
-            <h2 id="closer-title">These deals end December 31.</h2>
-            <p>Two floats or two saunas for the price of one, or a massage with a free float.</p>
+            <h2 id="closer-title">Start 2027 rested. These deals end December 31.</h2>
+            <p>Two floats or two saunas for the price of one, <span class="tp-show">the Triple Pack, </span>or a massage with a free float.</p>
           </div>
           <div class="btns cta-live">
             <a class="btn btn-primary" href="#deals">See the 2-for-1 deals</a>
@@ -785,6 +848,8 @@
       var now = new Date();
       var lastDay = new Date(root.getAttribute('data-last-day'));
       var ends = new Date(root.getAttribute('data-ends'));
+      var tpStarts = new Date(root.getAttribute('data-tp-starts'));
+      if (!isNaN(tpStarts) && now >= tpStarts) root.classList.add('tp-on');
       var line = document.getElementById('when-line');
       var closer = document.getElementById('closer-title');
       if (!isNaN(ends) && now >= ends) {
@@ -806,7 +871,7 @@
       function onScreen(el) { var r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight - 90; }
       function update() {
         var mid = window.innerHeight / 2, best = current, bestD = Infinity;
-        cards.forEach(function (c) { var r = c.getBoundingClientRect(); var d = Math.abs((r.top + r.bottom) / 2 - mid); if (d < bestD) { bestD = d; best = c; } });
+        cards.forEach(function (c) { if (!c.offsetParent) return; var r = c.getBoundingClientRect(); var d = Math.abs((r.top + r.bottom) / 2 - mid); if (d < bestD) { bestD = d; best = c; } });
         current = best;
         document.getElementById('bb-name').textContent = best.getAttribute('data-bb-name');
         document.getElementById('bb-sub').textContent = best.getAttribute('data-bb-sub');
