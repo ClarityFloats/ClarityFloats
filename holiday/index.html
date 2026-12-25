@@ -476,8 +476,7 @@
     .price-bubble b { font-size: 30px; }
     .price-bubble span { font-size: 11px; }
     @media (max-width: 640px) { .price-bubble b { font-size: 18px; } .price-bubble span { font-size: 9px; } }
-    .tp-show { display: none !important; }
-    .tp-on .tp-show { display: revert !important; }
+    #bf:not(.tp-on) .tp-show { display: none !important; }
     .tp-on .tp-hide { display: none !important; }
     .gift-note { display: flex; gap: 14px; align-items: flex-start; margin-top: 28px; padding: 18px 22px; border-radius: 1rem;
                  background: #fff; box-shadow: var(--card-shadow); }
